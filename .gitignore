@@ -1,0 +1,31 @@
+# Environment
+.env
+*.env
+keys.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data / model weights (too large for git)
+data/raw/
+results/models/*.zip
+results/models/*.pkl
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/

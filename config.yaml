@@ -1,0 +1,20 @@
+data:
+  symbol: "SPY"
+  train_start: "2022-01-01"
+  train_end: "2023-12-31"
+  test_start: "2024-01-01"
+  test_end: "2024-12-31"
+
+environment:
+  lookback_weeks: 4          # how many weeks of history the agent sees
+  initial_cash: 10000.0
+  transaction_cost: 0.001    # 0.1% per trade
+
+training:
+  total_timesteps: 50000
+  seed: 42
+  learning_rate: 0.0003
+  gamma: 0.99
+  n_steps: 256
+  batch_size: 64
+  n_eval_episodes: 10
